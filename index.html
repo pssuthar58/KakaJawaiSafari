@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAKA Jawai Leopard Safari - Wild Heritage & Adventure</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: {
+                            50: '#fdfbf7',
+                            100: '#f7f2e7',
+                            200: '#ebdcb9',
+                            500: '#d4af37',
+                            600: '#b89228',
+                            800: '#5c4813',
+                        },
+                        earth: {
+                            800: '#2c221e',
+                            900: '#1a1412',
+                        },
+                        granite: '#3a3d40',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        .hero-overlay {
+            background: linear-gradient(180deg, rgba(26,20,18,0.4) 0%, rgba(26,20,18,0.85) 100%);
+        }
+    </style>
+</head>
+<body class="bg-sand-50 text-earth-900 font-sans antialiased selection:bg-sand-500 selection:text-white">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-earth-900/90 backdrop-blur-md text-white border-b border-sand-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-sand-500 flex items-center justify-center text-earth-900 font-bold text-xl shadow-lg">
+                    J
+                </div>
+                <div>
+                    <span class="font-serif text-2xl font-bold tracking-wider block leading-tight text-sand-500">KAKA JAWAI SAFARI</span>
+                    <span class="text-xs text-stone-300 uppercase tracking-widest block font-light">Leopard Safaris</span>
+                </div>
+            </a>
+           
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
+                <a href="#about" class="hover:text-sand-500 transition-colors">About Jawai</a>
+                <a href="#packages" class="hover:text-sand-500 transition-colors">Safari Packages</a>
+                <a href="#experience" class="hover:text-sand-500 transition-colors">Experience</a>
+                <a href="#faq" class="hover:text-sand-500 transition-colors">FAQs</a>
+            </nav>
+
+            <!-- REPLACE PHONE NUMBER BELOW (e.g., 917615941478) -->
+            <a href="https://wa.me/917615941478?text=Hi!%20I%20am%20interested%20in%20booking%20a%20Jawai%20Safari.%20Please%20share%20details."
+               target="_blank"
+               class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.572-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                WhatsApp Booking
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 bg-stone-900 text-white overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=2000&q=80" alt="Wild Leopard in Granite Rocks" class="w-full h-full object-cover object-center scale-105 transform hover:scale-100 transition-transform duration-1000">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 my-auto">
+            <div class="max-w-3xl">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-sand-500/20 text-sand-500 text-sm font-semibold tracking-wider uppercase mb-6 border border-sand-500/30 backdrop-blur-md">
+                    The Granite Hill Sanctuary
+                </span>
+                <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6">
+                    Where Leopards Walk Among Sacred Hills
+                </h1>
+                <p class="text-lg sm:text-xl text-stone-300 font-light mb-8 leading-relaxed max-w-2xl">
+                    Experience India's most extraordinary wildlife sanctuary. Private 4x4 open gypsy safaris guided by local Rabari trackers in the heart of Rajasthan.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#book-form" class="inline-flex justify-center items-center px-8 py-4 bg-sand-500 hover:bg-sand-600 text-earth-900 font-bold rounded-lg transition-all shadow-xl text-center">
+                        Request Inquiry
+                    </a>
+                    <a href="https://wa.me/917615941478?text=Hi!%20I%20am%20interested%20in%20booking%20a%20Jawai%20Safari.%20Please%20share%20details." target="_blank" class="inline-flex justify-center items-center gap-3 px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-lg transition-all shadow-xl text-center">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.572-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                        Instant WhatsApp Inquiry
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Bar -->
+    <div class="bg-earth-800 text-stone-200 py-8 border-t border-b border-sand-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-2">
+                    <div class="font-serif text-3xl font-bold text-sand-500 mb-1">95%+</div>
+                    <div class="text-xs uppercase tracking-wider text-stone-400">Leopard Sighting Rate</div>
+                </div>
+                <div class="p-2">
+                    <div class="font-serif text-3xl font-bold text-sand-500 mb-1">4x4</div>
+                    <div class="text-xs uppercase tracking-wider text-stone-400">Modified Open Gypsies</div>
+                </div>
+                <div class="p-2">
+                    <div class="font-serif text-3xl font-bold text-sand-500 mb-1">Rabari</div>
+                    <div class="text-xs uppercase tracking-wider text-stone-400">Native Expert Trackers</div>
+                </div>
+                <div class="p-2">
+                    <div class="font-serif text-3xl font-bold text-sand-500 mb-1">100+</div>
+                    <div class="text-xs uppercase tracking-wider text-stone-400">Bird Species at Jawai Dam</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-sand-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-sand-600 font-semibold text-sm tracking-widest uppercase block mb-2">Unmatched Ecosystem</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-earth-900 mb-6 leading-tight">
+                        A Harmony of Wilderness, Heritage & Ancient Rock Formations
+                    </h2>
+                    <p class="text-stone-600 mb-6 leading-relaxed">
+                        Jawai is not a fenced national park; it is a pristine, open landscape shaped by billion-year-old granite formations, ancient caves, and serene lakes. Here, wild leopards roam freely alongside the local Rabari herdsmen in a rare, peaceful coexistence that has existed for generations.
+                    </p>
+                    <p class="text-stone-600 mb-8 leading-relaxed">
+                        Whether tracking big cats basking on sun-warmed rocks or spotting migratory birds along the Jawai Dam, our custom safari expeditions offer a rare glimpse into India's true wild soul.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-sand-500/20 flex items-center justify-center text-sand-600 shrink-0 mt-1">✓</div>
+                            <span class="text-stone-800 text-sm font-medium">No Forest Timings Limits (Flexible Safaris)</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-sand-500/20 flex items-center justify-center text-sand-600 shrink-0 mt-1">✓</div>
+                            <span class="text-stone-800 text-sm font-medium">Crocodile Spotting at Jawai Lake</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-sand-500/20 flex items-center justify-center text-sand-600 shrink-0 mt-1">✓</div>
+                            <span class="text-stone-800 text-sm font-medium">Professional Wildlife Photographers Friendly</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-sand-500/20 flex items-center justify-center text-sand-600 shrink-0 mt-1">✓</div>
+                            <span class="text-stone-800 text-sm font-medium">Private 4x4 Off-Road Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=80" alt="Safari Jeep in Jawai" class="rounded-2xl shadow-2xl w-full h-[480px] object-cover">
+                    <div class="absolute -bottom-6 -left-6 bg-earth-900 text-white p-6 rounded-xl shadow-xl hidden sm:block max-w-xs">
+                        <p class="font-serif text-lg font-semibold text-sand-500 mb-1">Morning & Evening Slots</p>
+                        <p class="text-xs text-stone-300">Optimum lighting for photography and peak wildlife movement times.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="py-20 bg-stone-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-sand-600 font-semibold text-sm tracking-widest uppercase block mb-2">Choose Your Experience</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-earth-900 mb-4">Safari Packages & Options</h2>
+                <p class="text-stone-600">All safaris include an open 4x4 Gypsy, professional driver, and local Rabari tracker.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Package 1 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-stone-200 flex flex-col hover:shadow-xl transition-shadow">
+                    <div class="p-8 flex-1">
+                        <span class="text-xs font-bold uppercase tracking-wider text-sand-600 bg-sand-50 px-3 py-1 rounded-full inline-block mb-4">Most Popular</span>
+                        <h3 class="font-serif text-2xl font-bold text-earth-900 mb-2">Private 4x4 Leopard Safari</h3>
+                        <p class="text-stone-600 text-sm mb-6">Exclusive gypsy for families, couples, and photography enthusiasts.</p>
+                        <ul class="space-y-3 text-sm text-stone-700 mb-8">
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Up to 6 Adults per Gypsy
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> 3 Hours Exclusive Safari Tour
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Granite Hills & Cave Tracking
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Resort Pick-up & Drop (Jawai area)
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="p-8 bg-stone-50 border-t border-stone-100 pt-6">
+                        <button onclick="bookPackage('Private 4x4 Leopard Safari')" class="w-full bg-earth-900 hover:bg-earth-800 text-white font-semibold py-3 px-4 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            <span>Inquire on WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border-2 border-sand-500 flex flex-col relative hover:shadow-xl transition-shadow">
+                    <div class="bg-sand-500 text-earth-900 text-xs font-bold uppercase tracking-widest text-center py-1.5">
+                        Recommended
+                    </div>
+                    <div class="p-8 flex-1">
+                        <span class="text-xs font-bold uppercase tracking-wider text-sand-600 bg-sand-50 px-3 py-1 rounded-full inline-block mb-4">Birding & Safari</span>
+                        <h3 class="font-serif text-2xl font-bold text-earth-900 mb-2">Jawai Dam & Wildlife Combo</h3>
+                        <p class="text-stone-600 text-sm mb-6">Complete experience covering leopards, migratory birds & crocodiles.</p>
+                        <ul class="space-y-3 text-sm text-stone-700 mb-8">
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Everything in Private Safari
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Jawai Dam Crocodile Trail
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Flamingos & Waterbirds Spotting
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Extended 3.5 Hours Duration
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="p-8 bg-stone-50 border-t border-stone-100 pt-6">
+                        <button onclick="bookPackage('Jawai Dam & Wildlife Combo')" class="w-full bg-sand-500 hover:bg-sand-600 text-earth-900 font-bold py-3 px-4 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            <span>Inquire on WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-stone-200 flex flex-col hover:shadow-xl transition-shadow">
+                    <div class="p-8 flex-1">
+                        <span class="text-xs font-bold uppercase tracking-wider text-sand-600 bg-sand-50 px-3 py-1 rounded-full inline-block mb-4">Custom Expeditions</span>
+                        <h3 class="font-serif text-2xl font-bold text-earth-900 mb-2">Full-Day Photography Special</h3>
+                        <p class="text-stone-600 text-sm mb-6">Designed specifically for professional photographers & naturalists.</p>
+                        <ul class="space-y-3 text-sm text-stone-700 mb-8">
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Both Morning & Evening Drives
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Dedicated Senior Wildlife Guide
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Custom Route Planning
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-emerald-600">✓</span> Rabari Cultural Village Walk
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="p-8 bg-stone-50 border-t border-stone-100 pt-6">
+                        <button onclick="bookPackage('Full-Day Photography Special')" class="w-full bg-earth-900 hover:bg-earth-800 text-white font-semibold py-3 px-4 rounded-lg transition-colors flex items-center justify-center gap-2">
+                            <span>Inquire on WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="py-20 bg-earth-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-sand-500 font-semibold text-sm tracking-widest uppercase block mb-2">What To Expect</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mb-4">Your Safari Journey</h2>
+                <p class="text-stone-400">A seamless wilderness adventure from start to finish.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="bg-earth-800/50 p-6 rounded-xl border border-sand-500/20 relative">
+                    <span class="font-serif text-4xl font-bold text-sand-500 mb-4 block">01</span>
+                    <h4 class="font-serif text-xl font-bold mb-2">Pickup & Briefing</h4>
+                    <p class="text-stone-400 text-sm">Your driver and guide arrive at your hotel/resort in a 4x4 open gypsy with tea/coffee.</p>
+                </div>
+                <div class="bg-earth-800/50 p-6 rounded-xl border border-sand-500/20 relative">
+                    <span class="font-serif text-4xl font-bold text-sand-500 mb-4 block">02</span>
+                    <h4 class="font-serif text-xl font-bold mb-2">Granite Hill Tracking</h4>
+                    <p class="text-stone-400 text-sm">Drive into the rugged hill terrain where local trackers spot leopards resting on granite boulders.</p>
+                </div>
+                <div class="bg-earth-800/50 p-6 rounded-xl border border-sand-500/20 relative">
+                    <span class="font-serif text-4xl font-bold text-sand-500 mb-4 block">03</span>
+                    <h4 class="font-serif text-xl font-bold mb-2">Lake & Wildlife Trail</h4>
+                    <p class="text-stone-400 text-sm">Head toward Jawai Dam for mugger crocodiles, migratory birds, and sunset views.</p>
+                </div>
+                <div class="bg-earth-800/50 p-6 rounded-xl border border-sand-500/20 relative">
+                    <span class="font-serif text-4xl font-bold text-sand-500 mb-4 block">04</span>
+                    <h4 class="font-serif text-xl font-bold mb-2">Safe Drop-Off</h4>
+                    <p class="text-stone-400 text-sm">Return to your resort with memorable wildlife moments and stunning photos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="book-form" class="py-20 bg-sand-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl shadow-xl p-8 sm:p-12 border border-stone-200">
+                <div class="text-center mb-8">
+                    <span class="text-sand-600 font-semibold text-sm tracking-widest uppercase block mb-2">Quick Booking Inquiry</span>
+                    <h2 class="font-serif text-3xl font-bold text-earth-900 mb-2">Check Safari Availability</h2>
+                    <p class="text-stone-600 text-sm">Submit details to connect directly with our team on WhatsApp.</p>
+                </div>
+
+                <form id="safariForm" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-stone-700 mb-2">Your Full Name</label>
+                        <input type="text" id="name" required placeholder="e.g. Rahul Sharma" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:ring-2 focus:ring-sand-500 focus:border-sand-500 outline-none transition-all">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-stone-700 mb-2">Preferred Safari Date</label>
+                            <input type="date" id="date" required class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:ring-2 focus:ring-sand-500 focus:border-sand-500 outline-none transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-stone-700 mb-2">Number of Guests</label>
+                            <select id="guests" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:ring-2 focus:ring-sand-500 focus:border-sand-500 outline-none transition-all">
+                                <option value="1-2 Persons">1-2 Persons</option>
+                                <option value="3-4 Persons">3-4 Persons</option>
+                                <option value="5-6 Persons">5-6 Persons</option>
+                                <option value="More than 6 (Multiple Gypsies)">More than 6 (Multiple Gypsies)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-stone-700 mb-2">Preferred Slot</label>
+                            <select id="slot" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:ring-2 focus:ring-sand-500 focus:border-sand-500 outline-none transition-all">
+                                <option value="Morning Safari (5:30 AM - 8:30 AM)">Morning Safari (5:30 AM - 8:30 AM)</option>
+                                <option value="Evening Safari (4:00 PM - 7:00 PM)">Evening Safari (4:00 PM - 7:00 PM)</option>
+                                <option value="Both Slots (Full Day)">Both Slots (Full Day)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-stone-700 mb-2">Package Choice</label>
+                            <select id="packageSelect" class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:ring-2 focus:ring-sand-500 focus:border-sand-500 outline-none transition-all">
+                                <option value="Private 4x4 Leopard Safari">Private 4x4 Leopard Safari</option>
+                                <option value="Jawai Dam & Wildlife Combo">Jawai Dam & Wildlife Combo</option>
+                                <option value="Full-Day Photography Special">Full-Day Photography Special</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 rounded-lg transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.572-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                        Send Inquiry to WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section id="faq" class="py-20 bg-stone-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-sand-600 font-semibold text-sm tracking-widest uppercase block mb-2">Got Questions?</span>
+                <h2 class="font-serif text-3xl font-bold text-earth-900">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-white rounded-xl shadow-sm border border-stone-200 p-6">
+                    <h3 class="font-serif text-lg font-bold text-earth-900 mb-2">What is the best time to visit Jawai for leopards?</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Jawai offers high sighting probability throughout the year. However, October to April provides pleasant weather, making early morning and evening safaris very comfortable.</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm border border-stone-200 p-6">
+                    <h3 class="font-serif text-lg font-bold text-earth-900 mb-2">Is it safe to see leopards in an open 4x4 Gypsy?</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">Yes, completely safe. Jawai leopards have coexisted with humans for decades and do not view vehicles or humans as prey. Our drivers and trackers maintain safe distances.</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm border border-stone-200 p-6">
+                    <h3 class="font-serif text-lg font-bold text-earth-900 mb-2">How do I reach Jawai?</h3>
+                    <p class="text-stone-600 text-sm leading-relaxed">The nearest airports are Udaipur (UDR - ~130 km) and Jodhpur (JDH - ~150 km). The nearest major railway station is Falna or Jawai Bandh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-earth-900 text-stone-400 py-12 border-t border-sand-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left flex flex-col sm:flex-row justify-between items-center gap-6">
+            <div>
+                <span class="font-serif text-xl font-bold text-sand-500 block">KAKA JAWAI LEOPARD SAFARI</span>
+                <p class="text-xs text-stone-500 mt-1">Official Safari Inquiry Portal • Jawai Bandh, Pali, Rajasthan</p>
+            </div>
+            <div class="text-xs text-stone-500">
+                &copy; 2026 KAKA JAWAI LEOPARD SAFARI. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917615941478?text=Hi!%20I%20want%20to%20inquire%20about%20a%20Jawai%20Safari."
+       target="_blank"
+       class="fixed bottom-6 right-6 z-50 bg-emerald-600 hover:bg-emerald-500 text-white p-4 rounded-full shadow-2xl transition-all transform hover:scale-110 flex items-center justify-center group"
+       title="Chat on WhatsApp">
+        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.572-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    </a>
+
+    <!-- JavaScript logic -->
+    <script>
+        // Update this variable with your actual WhatsApp phone number (with country code, e.g., "917615941478")
+        const WHATSAPP_NUMBER = "917615941478";
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+           
+            const name = document.getElementById('name').value;
+            const date = document.getElementById('date').value;
+            const guests = document.getElementById('guests').value;
+            const slot = document.getElementById('slot').value;
+            const packageChoice = document.getElementById('packageSelect').value;
+
+            const text = `*New Jawai Safari Inquiry*%0A%0A` +
+                         `*Name:* ${encodeURIComponent(name)}%0A` +
+                         `*Date:* ${encodeURIComponent(date)}%0A` +
+                         `*Guests:* ${encodeURIComponent(guests)}%0A` +
+                         `*Slot:* ${encodeURIComponent(slot)}%0A` +
+                         `*Package:* ${encodeURIComponent(packageChoice)}`;
+
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+            window.open(url, '_blank');
+        }
+
+        function bookPackage(packageName) {
+            const selectEl = document.getElementById('packageSelect');
+            if(selectEl) selectEl.value = packageName;
+           
+            document.getElementById('book-form').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html> 
